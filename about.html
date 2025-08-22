@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sindh Baker's Islamkot</title>
+<!-- CSS -->
+  <link rel="stylesheet" href="style.css">
+  <!-- Remixicon & FontAwesome -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+</head>
+<body>
+
+<!-- Header / Navbar -->
+<nav class="navbar">
+
+
+  <ul class="nav_items" id="nav_links">
+    <li><a href="home.html#home">Home</a></li>
+    <li><a href="about.html">About</a></li>
+    <li><a href="services.html">Services</a></li>
+    <li><a href="gallery.html">Gallery</a></li>
+    <li><a href="contact.html">Contact</a></li>
+  </ul>
+</nav>
+
+<!-- About Video Section -->
+<div class="about_video">
+  <video autoplay muted loop playsinline>
+    <source src="videos/About.mp4" type="video/mp4">
+  </video>
+</div>
+
+<!-- Team Section -->
+<section class="team">
+  <h1>Our <span>Team</span></h1>
+  <div class="team_box">
+    <div class="profile">
+      <img src="img/Leader of bakery.jpg" alt="Subash Vankwani">
+      <div class="info">
+        <h2 class="name">-Subash Vankwani</h2>
+        <p class="bio">Founder & Leader – He guides the team with passion, ensuring every treat is crafted with care, quality, and love.</p>
+        <div class="team_icon">
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile">
+      <img src="img/Assistant Baker.jpg" alt="Shivam Vankwani">
+      <div class="info">
+        <h2 class="name">-Shivam Vankwani</h2>
+        <p class="bio">Assistant Baker – He supports the team with dedication and care, ensuring every product meets our highest standards.</p>
+        <div class="team_icon">
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+      </div>
+    </div>
+
+    <div class="profile">
+      <img src="img/Sales & Customer Care.jpg" alt="Moksh">
+      <div class="info">
+        <h2 class="name">-Moksh</h2>
+        <p class="bio">Sales & Customer Care – He ensures every customer feels welcome and satisfied, making their bakery experience truly delightful.</p>
+        <div class="team_icon">
+          <i class="fa-brands fa-facebook-f"></i>
+          <i class="fa-brands fa-twitter"></i>
+          <i class="fa-brands fa-instagram"></i>
+        </div>
+      </div>
+    </div>
+
+    
+  </div>
+</section>
+<script>
+const profiles = document.querySelectorAll('.team .profile');
+
+profiles.forEach(profile => {
+    profile.addEventListener('click', () => {
+        // Remove 'active' from all profiles
+        profiles.forEach(p => p.classList.remove('active'));
+
+        // Add 'active' to clicked profile
+        profile.classList.add('active');
+    });
+});
+</script>
+
+</body>
+</html>

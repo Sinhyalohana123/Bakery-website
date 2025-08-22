@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sindh Baker's Islamkot</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="video-container">
+    <video id="introVideo" autoplay muted>
+      <source src="videos/startvideo.mp4" type="video/mp4">
+      Your browser does not support video.
+    </video>
+
+   
+
+    <!-- Get Started button (video end hone ke baad show hoga) -->
+    <button id="exploreBtn" class="explore-btn">Get Started</button>
+  </div>
+
+  <script>
+    const video = document.getElementById("introVideo");
+    const exploreBtn = document.getElementById("exploreBtn");
+
+    // Jab video khatam hoga to button show hoga
+    video.addEventListener("ended", () => {
+      exploreBtn.style.display = "block";
+      exploreBtn.classList.add("show"); // CSS animation se slide-up
+    });
+
+    // Page Transition div banate hain
+    const overlay = document.createElement("div");
+    overlay.classList.add("page-transition");
+    document.body.appendChild(overlay);
+
+    // Button click hone par effect dikhayega aur phir redirect hoga
+    exploreBtn.addEventListener("click", () => {
+      overlay.classList.add("active"); // overlay ko activate karo
+      setTimeout(() => {
+        window.location.href = "home.html"; 
+      }, 1200); // 1.2s baad page redirect
+    });
+  </script>
+
+</body>
+</html>
